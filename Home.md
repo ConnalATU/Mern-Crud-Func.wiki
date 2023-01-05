@@ -73,3 +73,20 @@ Dependency installs
 * Visual Studio Code
 * Github 
 
+***
+Resources
+***
+
+https://www.tensorflow.org/js/tutorials
+https://curiousily.com/posts/predicting-house-prices-using-linear-regression-with-tensorflow-js/
+http://www.stat.yale.edu/Courses/1997-98/101/linreg.htm
+Artificial Intelligence in Javascript - Google Tensorflow Node JS Tutorial - https://www.youtube.com/watch?v=P95P7IeO3-I
+https://reactjs.org/docs/hooks-intro.html
+https://reactjs.org/docs/components-and-props.html
+https://www.geeksforgeeks.org/reactjs-functional-components/
+https://developers.google.com/machine-learning/crash-course
+
+
+
+
+
