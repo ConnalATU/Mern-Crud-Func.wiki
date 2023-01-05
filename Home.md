@@ -21,6 +21,8 @@ I used bootstrap for the front end design, using a carousel to display different
 
 I used mongoose to communicate with MongoDB, I separated out the connection in the file architecture as I thought this would reduce the complexity of the server.js file and make it easier to maintain. 
 
+The APP is fully functional and all sections are working.
+
 ***
 User Guide
 ***
