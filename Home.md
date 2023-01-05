@@ -69,6 +69,9 @@ Dependency installs
 * Node.js - Tensorflow.js, mongodb/mongoose,
 * React - Router-dom, bootstrap, axios
 
+***
+Tools
+***
 
 * Visual Studio Code
 * Github 
