@@ -33,7 +33,7 @@ User Guide
 * Backend will start at http://localhost:4000/
 * Go to "ADD" in the navigation, user can enter, week(number) usage(number) company(string) and date(date).
 * Sample data has been added to the DB, when entering data, enter 12 for week. 11 weeks have been added already. Enter number between 100-500 for best results. The machine learning algorithm works off linear data. The next entry should be week 12.
-* User will get a alert prompt if successful and prediction will be made.
+* User will get an alert prompt if successful and prediction will be made.
 * Display component will display records in the database.
 * User can delete and edit records from the display page.
 * User can search the database entries by searching for electricity companies from the home page.
