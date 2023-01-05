@@ -40,15 +40,15 @@ User Guide
 
 The solution was custom made for my application using tensorflow.js resources, there is not many resources for this online as more people choose to build machine learning applications in python but it goes to show how powerful the MERN stack can be by using a combination of libraries and resources. 
 
-
-Extras Added
-
 ***
-All components completed as functional components 
-Search function
-Machine Learning using linear regression 
-Error Handling
-Efficient Coding
+Extras Added
+***
+
+* All components completed as functional components 
+* Search function
+* Machine Learning using linear regression 
+* Error Handling
+* Efficient Coding
 
 ***
 Technology used
