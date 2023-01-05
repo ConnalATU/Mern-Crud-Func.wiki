@@ -17,7 +17,7 @@ I added machine learning to the project, when a user enters their electricity da
 
 I wrote the whole project using reacts functional components, I thought this was a more efficient and concise way to build the application, I was able to build the application in much less code than OOP. I used react hooks and passed data to components using props. React now recommends this way of programming, it adds advantages for testing, maintainability, readability and debugging. While OOP would still offer more functionality for bigger applications, I thought functional programming solved this particular problem more efficiently. 
 
-I used bootstrap for the front end design, using a carousel to display different providers prices, I used bootstrap forms throughout, this created a consistent design that flowed throughout the application. 
+I used bootstrap for the front end design, using a carousel to display different providers prices, I used bootstrap forms throughout, this created a consistent design that flowed throughout the application. I used HTML 5 validation to require fields on the form.
 
 I used mongoose to communicate with MongoDB, I separated out the connection in the file architecture as I thought this would reduce the complexity of the server.js file and make it easier to maintain. 
 
@@ -30,7 +30,7 @@ User Guide
 * In the backend folder, open cmd directory and type node server.js 
 * Backend will start at http://localhost:4000/
 * Go to "ADD" in the navigation, user can enter, week(number) usage(number) company(string) and date(date).
-* Sample data has been added to the DB, when entering data, enter 12 for week. 11 weeks have been added already. The machine learning algorithm works off linear data. The next entry should be week 12.
+* Sample data has been added to the DB, when entering data, enter 12 for week. 11 weeks have been added already. Enter number between 100-500 for best results. The machine learning algorithm works off linear data. The next entry should be week 12.
 * User will get a alert prompt if successful and prediction will be made.
 * Display component will display records in the database.
 * User can delete and edit records from the display page.
